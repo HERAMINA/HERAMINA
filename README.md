@@ -3,12 +3,8 @@
 </p> 
 
 
+"ℑ 𝔴𝔦𝔰𝔥 𝔱𝔥𝔢𝔯𝔢 𝔴𝔞𝔰 𝔞 𝔴𝔞𝔶 𝔱𝔬 𝔨𝔫𝔬𝔴 𝔶𝔬𝔲'𝔯𝔢 𝔦𝔫 𝔱𝔥𝔢 𝔤𝔬𝔬𝔡 𝔬𝔩𝔡 𝔡𝔞𝔶𝔰 𝔟𝔢𝔣𝔬𝔯𝔢 𝔶𝔬𝔲'𝔳𝔢 𝔞𝔠𝔱𝔲𝔞𝔩𝔩𝔶 𝔩𝔢𝔣𝔱 𝔱𝔥𝔢𝔪." - 𝔗𝔥𝔢 𝔒𝔣𝔣𝔦𝔠𝔢
 
-<div align="center">
-
-$$\color{#4682B4}\mathfrak{"I\ wish\ there\ was\ a\ way\ to\ know\ you're\ in\ the\ good\ old\ days\ before\ you've\ actually\ left\ them."\ -\ The\ Office}$$
-
-</div>
 
 
 
