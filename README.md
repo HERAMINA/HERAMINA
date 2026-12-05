@@ -7,5 +7,5 @@
 
 
 <p align="center">
-  <img src="https://i.pinimg.com/1200x/e6/3f/24/e63f24618097781bd8359e3dfc737ed0.jpg" width="800" alt="Mô tả ảnh" />
+  <img src="https://i.pinimg.com/1200x/e6/3f/24/e63f24618097781bd8359e3dfc737ed0.jpg" width="900" alt="Mô tả ảnh" />
 </p>
