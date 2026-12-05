@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://i.pinimg.com/1200x/95/6a/b8/956ab8105280da0bf46848446a55c4a8.jpg" width="80%" height="200" alt="Banner" />
+  <img src="https://i.pinimg.com/736x/c6/f4/7f/c6f47fdc1f6b4341af261269bfc80c36.jpg" width="100%" height="200" alt="Banner" />
 </p>
 
 
